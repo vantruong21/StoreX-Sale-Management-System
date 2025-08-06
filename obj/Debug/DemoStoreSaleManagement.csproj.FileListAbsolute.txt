@@ -1,0 +1,15 @@
+F:\ASM of Trường\DemoStoreSaleManagement\bin\Debug\DemoStoreSaleManagement.exe.config
+F:\ASM of Trường\DemoStoreSaleManagement\bin\Debug\DemoStoreSaleManagement.exe
+F:\ASM of Trường\DemoStoreSaleManagement\bin\Debug\DemoStoreSaleManagement.pdb
+F:\ASM of Trường\DemoStoreSaleManagement\obj\Debug\DemoStoreSaleManagement.csproj.AssemblyReference.cache
+F:\ASM of Trường\DemoStoreSaleManagement\obj\Debug\DemoStoreSaleManagement.Main.resources
+F:\ASM of Trường\DemoStoreSaleManagement\obj\Debug\DemoStoreSaleManagement.Login.resources
+F:\ASM of Trường\DemoStoreSaleManagement\obj\Debug\DemoStoreSaleManagement.Management.resources
+F:\ASM of Trường\DemoStoreSaleManagement\obj\Debug\DemoStoreSaleManagement.Order.resources
+F:\ASM of Trường\DemoStoreSaleManagement\obj\Debug\DemoStoreSaleManagement.Product.resources
+F:\ASM of Trường\DemoStoreSaleManagement\obj\Debug\DemoStoreSaleManagement.Properties.Resources.resources
+F:\ASM of Trường\DemoStoreSaleManagement\obj\Debug\DemoStoreSaleManagement.Report.resources
+F:\ASM of Trường\DemoStoreSaleManagement\obj\Debug\DemoStoreSaleManagement.csproj.GenerateResource.cache
+F:\ASM of Trường\DemoStoreSaleManagement\obj\Debug\DemoStoreSaleManagement.csproj.CoreCompileInputs.cache
+F:\ASM of Trường\DemoStoreSaleManagement\obj\Debug\DemoStoreSaleManagement.exe
+F:\ASM of Trường\DemoStoreSaleManagement\obj\Debug\DemoStoreSaleManagement.pdb
