@@ -334,6 +334,82 @@ namespace DemoStoreSaleManagement
                 MessageBox.Show("Error system: " + ex.Message);
             }
         }
+
+        private void btnEmployeeEdit_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                using (SqlConnection connection = new SqlConnection("Server=DESKTOP-2I2MU8Q;Database=StoreSaleX;Integrated Security=true"))
+                {
+                    connection.Open();
+                    string edit = "UPDATE employee SET EmployeeName = @EmployeeName, Position = @Position, AuthorityLevel = @AuthorityLevel, Username = @Username, Password = @Password WHERE EmployeeID = @EmployeeID";
+                    SqlCommand cmd = new SqlCommand(edit, connection);
+                    cmd.Parameters.Add("@EmployeeID", SqlDbType.Int).Value = Convert.ToInt32(txtEmployeeID.Text);
+                    cmd.Parameters.Add("@EmployeeName", SqlDbType.VarChar).Value = txtEmployeeName.Text;
+                    cmd.Parameters.Add("@Position", SqlDbType.VarChar).Value = txtPosition.Text;
+                    cmd.Parameters.Add("@AuthorityLevel", SqlDbType.Int).Value = Convert.ToInt32(txtAuthorityLevel.Text);
+                    cmd.Parameters.Add("@Username", SqlDbType.VarChar).Value = txtUserName.Text;
+                    cmd.Parameters.Add("@Password", SqlDbType.VarChar).Value = txtPassword.Text;
+                    cmd.ExecuteNonQuery();
+                    MessageBox.Show("Edit Employee successfully!");
+                    loadTableEmployee(); // Load data after update
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error system: " + ex.Message);
+            }
+        }
+
+        private void btnCategoryEdit_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                using (SqlConnection connection = new SqlConnection("Server=DESKTOP-2I2MU8Q;Database=StoreSaleX;Integrated Security=true"))
+                { 
+                    connection.Open();
+                    string edit = "UPDATE category SET CategoryName = @CategoryName, Description = @Description WHERE CategoryID = @CategoryID";
+                    SqlCommand cmd = new SqlCommand(edit, connection);
+                    cmd.Parameters.Add("@CategoryID", SqlDbType.Int).Value = Convert.ToInt32(txtCategoryID.Text);
+                    cmd.Parameters.Add("@CategoryName", SqlDbType.VarChar).Value = txtCategoryName.Text;
+                    cmd.Parameters.Add("@Description", SqlDbType.VarChar).Value = txtCategoryDescription.Text;
+                    cmd.ExecuteNonQuery();
+                    MessageBox.Show("Edit Category successfully!");
+                    loadTableCategory(); // Load data after update
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error system: " + ex.Message);
+            }
+
+        }
+
+        private void btnSupplierEdit_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                using (SqlConnection connection = new SqlConnection("Server=DESKTOP-2I2MU8Q;Database=StoreSaleX;Integrated Security=true"))
+                {
+                    connection.Open();
+                    string edit = "UPDATE supplier SET SupplierName = @SupplierName, Phone = @Phone, Email = @Email, Address = @Address WHERE SupplierID = @SupplierID";
+                    SqlCommand cmd = new SqlCommand(edit, connection);
+                    cmd.Parameters.Add("@SupplierID", SqlDbType.Int).Value = Convert.ToInt32(txtSupplierID.Text);
+                    cmd.Parameters.Add("@SupplierName", SqlDbType.VarChar).Value = txtSupplierName.Text;
+                    cmd.Parameters.Add("@Phone", SqlDbType.VarChar).Value = txtSupplierPhone.Text;
+                    cmd.Parameters.Add("@Email", SqlDbType.VarChar).Value = txtSupplierEmail.Text;
+                    cmd.Parameters.Add("@Address", SqlDbType.VarChar).Value = txtSupplierAdress.Text;
+                    cmd.ExecuteNonQuery();
+                    MessageBox.Show("Edit Supplier successfully!");
+                    loadTableSupplier(); // Load data after update
+                }
+
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error system: " + ex.Message);
+            }
+        }
     }
 }
 

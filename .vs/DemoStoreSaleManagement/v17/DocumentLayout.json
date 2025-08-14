@@ -3,16 +3,32 @@
   "WorkspaceRootPath": "F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|solutionrelative:report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|f:\\asm of tr\u01B0\u1EDDng\\demostoresalemanagement\\management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|solutionrelative:management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|f:\\asm of tr\u01B0\u1EDDng\\demostoresalemanagement\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|f:\\asm of tr\u01B0\u1EDDng\\demostoresalemanagement\\management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|solutionrelative:management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|solutionrelative:main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|f:\\asm of tr\u01B0\u1EDDng\\demostoresalemanagement\\management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|solutionrelative:management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|solutionrelative:product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|f:\\asm of tr\u01B0\u1EDDng\\demostoresalemanagement\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|solutionrelative:report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED61A7BE-7FCF-4A4F-859B-8415ECF5FE34}|DemoStoreSaleManagement.csproj|solutionrelative:order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 338,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -42,39 +58,90 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Management.cs",
+              "DocumentMoniker": "F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\Management.cs",
+              "RelativeDocumentMoniker": "Management.cs",
+              "ToolTip": "F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\Management.cs",
+              "RelativeToolTip": "Management.cs",
+              "ViewState": "AgIAAHEBAAAATjMzMzMLwIQBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T11:42:40.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Management.cs [Design]",
+              "DocumentMoniker": "F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\Management.cs",
+              "RelativeDocumentMoniker": "Management.cs",
+              "ToolTip": "F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\Management.cs [Design]",
+              "RelativeToolTip": "Management.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T11:42:11.736Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cs",
+              "DocumentMoniker": "F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\Login.cs",
+              "RelativeDocumentMoniker": "Login.cs",
+              "ToolTip": "F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\Login.cs",
+              "RelativeToolTip": "Login.cs",
+              "ViewState": "AgIAACUAAADQ08zMzMwUwDwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T14:29:29.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\Product.cs",
+              "RelativeDocumentMoniker": "Product.cs",
+              "ToolTip": "F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\Product.cs",
+              "RelativeToolTip": "Product.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAABsvXcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T13:47:54.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Order.cs",
+              "DocumentMoniker": "F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\Order.cs",
+              "RelativeDocumentMoniker": "Order.cs",
+              "ToolTip": "F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\Order.cs",
+              "RelativeToolTip": "Order.cs",
+              "ViewState": "AgIAAIoAAAAAXWZmZmYZwI0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T13:45:46.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Main.cs",
               "DocumentMoniker": "F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\Main.cs",
               "RelativeDocumentMoniker": "Main.cs",
               "ToolTip": "F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\Main.cs",
               "RelativeToolTip": "Main.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAFsAAACABQAAAAAawEkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-06T14:59:38.113Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Management.cs",
-              "DocumentMoniker": "F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\Management.cs",
-              "RelativeDocumentMoniker": "Management.cs",
-              "ToolTip": "F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\Management.cs",
-              "RelativeToolTip": "Management.cs",
-              "ViewState": "AgIAAFkBAAAAAAAAAAAAAEoBAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-18T03:21:13.223Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "Report.cs",
               "DocumentMoniker": "F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\Report.cs",
               "RelativeDocumentMoniker": "Report.cs",
               "ToolTip": "F:\\ASM of Tr\u01B0\u1EDDng\\DemoStoreSaleManagement\\Report.cs",
               "RelativeToolTip": "Report.cs",
-              "ViewState": "AgIAAD8AAACgZmZmZmYqwFEAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAA0f/////5vyYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-07-16T17:39:51.996Z",
               "EditorCaption": ""

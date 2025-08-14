@@ -226,6 +226,7 @@
             this.btnEmployeeEdit.TabIndex = 1;
             this.btnEmployeeEdit.Text = "Edit";
             this.btnEmployeeEdit.UseVisualStyleBackColor = true;
+            this.btnEmployeeEdit.Click += new System.EventHandler(this.btnEmployeeEdit_Click);
             // 
             // btnEmployeeAdd
             // 
@@ -337,6 +338,7 @@
             this.btnCategoryEdit.TabIndex = 13;
             this.btnCategoryEdit.Text = "Edit";
             this.btnCategoryEdit.UseVisualStyleBackColor = true;
+            this.btnCategoryEdit.Click += new System.EventHandler(this.btnCategoryEdit_Click);
             // 
             // btnCategoryAdd
             // 
@@ -485,6 +487,7 @@
             this.btnSupplierEdit.TabIndex = 13;
             this.btnSupplierEdit.Text = "Edit";
             this.btnSupplierEdit.UseVisualStyleBackColor = true;
+            this.btnSupplierEdit.Click += new System.EventHandler(this.btnSupplierEdit_Click);
             // 
             // btnSupplierAdd
             // 
